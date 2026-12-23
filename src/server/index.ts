@@ -9,7 +9,7 @@ const chatCompletion = async(inputText: string) => {
   return await openai.chat.completions.create({
       messages: [
         { role: "system",
-          content: `Transfer the pronounciation of Khmer to sentence, tell me the Khmer sentence corresponding to it and the meaning of them in English. ${inputText}` 
+          content: `Transfer the pronounciations of Khmer to sentence, tell me the Khmer sentence corresponding to it and the meaning of them. ${inputText}` 
         }
       ],
       model: "gpt-3.5-turbo",
